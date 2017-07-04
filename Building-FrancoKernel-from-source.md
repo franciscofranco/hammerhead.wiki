@@ -26,7 +26,7 @@ Much of the below is borrowed from [here](https://forum.xda-developers.com/andro
 1. You can probably get away without these variables since the default config seems to define them, but just in case
     ```
     export ARCH=arm
-    export CROSS_COMPILE=arm-eabi
+    export CROSS_COMPILE=arm-eabi-
     ```
 1. Change directory into the kernel source folder (assuming it's in your home folder)
     ```
