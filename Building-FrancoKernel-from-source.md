@@ -4,6 +4,10 @@ I'm writing this as a newbie to building Linux kernels. This is the first kernel
 I first attempted to build on Mac OS X and ran into enough problems that I decided to try a Linux virtual machine. This guide assumes you are working on Ubuntu 14.04 64-bit, but should work on other versions and distributions. If you're a Mac user, consider installing [VirtualBox](https://www.virtualbox.org/wiki/Downloads) as your virtualization software with [Ubuntu 14.04](https://www.ubuntu.com/download) as your guest machine.
 
 ### Build prerequisites
+1. Update installed packages
+    ```
+    sudo apt-get update && sudo apt-get dist-upgrade
+    ```
 1. Install required packages ([source](https://www.gadgetdaily.xyz/build-you-own-android-kernel-with-ubuntu/))
     ```
     sudo apt-get install build-essential kernel-package libncurses5-dev bzip2
@@ -33,10 +37,10 @@ Much of the below is borrowed from [here](https://forum.xda-developers.com/andro
     cd ~/hammerhead
     ```
 1. (Optionally) Customize your kernel config using GUI ([source](https://forum.xda-developers.com/showthread.php?t=1197147))
-    - `make xconfig` or via text editor `vi arch/arm/config/hammerhead_defconfig`
+    - `make xconfig` or via text editor `vi arch/arm/config/franco_defconfig`
 1. Create the build config file:
     ```
-    make defconfig hammerhead_defconfig
+    make defconfig franco_defconfig
     ```
 1. Build with your desired number of concurrent threads
     `make -j4`
